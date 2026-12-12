@@ -1,0 +1,16 @@
+{
+    "time":  "2026-12-12T12:13:57.197Z",
+    "apps":  [
+                 {
+                     "name":  "Honeygain",
+                     "usd":  null,
+                     "error":  "no token"
+                 },
+                 {
+                     "name":  "Pawns",
+                     "usd":  null,
+                     "error":  "no token"
+                 }
+             ],
+    "version":  1
+}
